@@ -1,0 +1,43 @@
+
+.employee-form {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  max-width: 600px;
+}
+
+.employee-form h2 {
+  margin-bottom: 20px;
+}
+
+.employee-form label {
+  display: block;
+  margin: 15px 0 7px;
+  font-weight: bold;
+}
+
+.employee-form input {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.form-buttons button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+}
+
+.form-buttons button:last-child {
+  background: #64748b;
+}

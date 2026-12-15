@@ -1,0 +1,33 @@
+
+/* Main Application Layout */
+
+.main-layout {
+  display: flex;
+  min-height: calc(100vh - 85px);
+  width: 100%;
+  background-color: #f1f5f9;
+}
+
+/* Main Content Area */
+
+.content {
+  flex: 1;
+  min-width: 0;
+  padding: 35px;
+  color: #1e293b;
+  overflow-x: auto;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 768px) {
+  .content {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 500px) {
+  .content {
+    padding: 15px;
+  }
+}

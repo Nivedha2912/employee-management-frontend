@@ -1,0 +1,235 @@
+
+/* Department Management Page */
+
+.department-list {
+  width: 100%;
+  overflow-x: auto;
+  color: #1e293b;
+}
+
+/* Header */
+
+.department-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.department-header h2 {
+  font-size: 28px;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.department-header p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Add Department Button */
+
+.add-department-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.add-department-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Filters */
+
+.department-filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.department-filters input,
+.department-filters select {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background-color: white;
+  font-size: 14px;
+  outline: none;
+}
+
+.department-filters input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.department-filters input:focus,
+.department-filters select:focus {
+  border-color: #2563eb;
+}
+
+/* Department Table */
+
+.department-list table {
+  width: 100%;
+  min-width: 650px;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+}
+
+.department-list th {
+  background-color: #f8fafc;
+  color: #475569;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  font-weight: 700;
+}
+
+.department-list th,
+.department-list td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+.department-list td {
+  color: #334155;
+}
+
+.department-list tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+/* Status Badges */
+
+.department-active,
+.department-inactive {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.department-active {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.department-inactive {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* Action Buttons */
+
+.edit-department-btn,
+.delete-department-btn {
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+.edit-department-btn {
+  background-color: #16a34a;
+}
+
+.edit-department-btn:hover {
+  background-color: #15803d;
+}
+
+.delete-department-btn {
+  background-color: #dc2626;
+}
+
+.delete-department-btn:hover {
+  background-color: #b91c1c;
+}
+
+/* Department Count */
+
+.department-count {
+  margin-top: 20px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Pagination */
+
+.department-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.department-pagination select {
+  padding: 9px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: white;
+}
+
+.department-pagination button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.department-pagination button:hover:not(:disabled) {
+  background-color: #1d4ed8;
+}
+
+.department-pagination button:disabled {
+  background-color: #cbd5e1;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .department-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .department-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .department-filters input,
+  .department-filters select {
+    width: 100%;
+  }
+
+  .department-pagination {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+

@@ -1,0 +1,265 @@
+
+/* Employee Management Page */
+
+.employee-list {
+  width: 100%;
+  overflow-x: auto;
+  color: #1e293b;
+}
+
+/* Page Header */
+
+.employee-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.employee-header h2 {
+  font-size: 28px;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.employee-header p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Add Employee Button */
+
+.add-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.add-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Search and Filters */
+
+.employee-filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.employee-filters input,
+.employee-filters select {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 14px;
+  background-color: white;
+  outline: none;
+}
+
+.employee-filters input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.employee-filters input:focus,
+.employee-filters select:focus {
+  border-color: #2563eb;
+}
+
+/* Sorting */
+
+.employee-sorting {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.employee-sorting label {
+  font-weight: 600;
+  color: #475569;
+  font-size: 14px;
+}
+
+.employee-sorting select {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background-color: white;
+  font-size: 14px;
+}
+
+/* Employee Table */
+
+.employee-list table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+}
+
+.employee-list th {
+  background-color: #f8fafc;
+  color: #475569;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  font-weight: 700;
+}
+
+.employee-list th,
+.employee-list td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+.employee-list td {
+  color: #334155;
+}
+
+.employee-list tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+/* Status Badges */
+
+.status-active,
+.status-inactive {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-active {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status-inactive {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* Action Buttons */
+
+.edit-btn,
+.delete-btn {
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+.edit-btn {
+  background-color: #16a34a;
+}
+
+.edit-btn:hover {
+  background-color: #15803d;
+}
+
+.delete-btn {
+  background-color: #dc2626;
+}
+
+.delete-btn:hover {
+  background-color: #b91c1c;
+}
+
+/* Employee Count */
+
+.employee-count {
+  margin-top: 20px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Pagination */
+
+.employee-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.employee-pagination label {
+  color: #475569;
+  font-size: 14px;
+}
+
+.employee-pagination select {
+  padding: 9px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: white;
+}
+
+.employee-pagination button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.employee-pagination button:hover:not(:disabled) {
+  background-color: #1d4ed8;
+}
+
+.employee-pagination button:disabled {
+  background-color: #cbd5e1;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .employee-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .employee-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .employee-filters input,
+  .employee-filters select {
+    width: 100%;
+  }
+
+  .employee-pagination {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+

@@ -1,0 +1,33 @@
+
+header {
+  width: 100%;
+  background-color: #ffffff;
+  color: #1e293b;
+  padding: 20px 30px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+header p {
+  margin-top: 6px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 16px 20px;
+  }
+
+  header h1 {
+    font-size: 20px;
+  }
+}
